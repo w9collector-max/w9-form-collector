@@ -1,0 +1,46 @@
+/* Scoped to W9Collector administration; core WordPress buttons and tables remain intact. */
+body[class*="w9fc_"] #wpbody-content .wrap,
+body.toplevel_page_w9fc_entries #wpbody-content .wrap { max-width: 1200px; }
+body[class*="w9fc_"] .wrap .card { box-sizing: border-box; max-width: 960px; margin: 18px 0; padding: 20px 24px; }
+body[class*="w9fc_"] .wrap .card h2 { margin-top: 0; }
+.w9fc-admin-settings .form-table { max-width: 960px; table-layout: fixed; }
+.w9fc-admin-settings .form-table th { width: 210px; }
+.w9fc-admin-settings .form-table td { min-width: 0; }
+.w9fc-admin-settings .form-table input.regular-text { max-width: 100%; }
+.w9fc-admin-settings .form-table .description { max-width: 680px; overflow-wrap: anywhere; }
+.w9fc-action-row, .w9fc-license-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.w9fc-action-row .button, .w9fc-license-actions .button { margin: 0; }
+.w9fc-template-control .w9fc-template-name { margin-top: 10px; }
+.w9fc-page-list { display: grid; gap: 0; }
+.w9fc-page-item { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 15px 0; border-top: 1px solid #dcdcde; }
+.w9fc-page-item:first-child { border-top: 0; }
+.w9fc-page-item code { display: inline-block; margin-top: 5px; overflow-wrap: anywhere; }
+.w9fc-page-warning { width: 100%; margin: 0; color: #8a4b00; }
+.w9fc-license-actions { align-items: flex-end; gap: 12px; }
+.w9fc-license-actions form { margin: 0; }
+.w9fc-license-actions form:first-child { display: flex; align-items: flex-end; gap: 8px; flex-wrap: wrap; }
+.w9fc-license-actions input { margin-top: 5px; }
+.w9fc-license-actions .button { min-height: 32px; }
+.w9fc-license-actions .button.button-link-delete, .w9fc-license-actions .button.delete { color: #b32d2e; }
+.w9fc-license-actions .button.button-link-delete:hover, .w9fc-license-actions .button.delete:hover { color: #8a2424; }
+body[class*="w9fc_"] .wrap .tablenav, body[class*="w9fc_"] .wrap .search-box { height: auto; min-height: 32px; }
+body[class*="w9fc_"] .wrap .widefat { overflow-wrap: anywhere; }
+body[class*="w9fc_"] .wrap .tablenav .actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+body[class*="w9fc_"] .wrap .tablenav .actions select { max-width: 100%; }
+body[class*="w9fc_"] .wrap .button:focus-visible { outline: 2px solid #135e96; outline-offset: 2px; }
+@media (max-width: 782px) {
+  body[class*="w9fc_"] .wrap .card { padding: 16px; }
+  .w9fc-admin-settings .form-table { display: block; }
+  .w9fc-admin-settings .form-table tbody, .w9fc-admin-settings .form-table tr { display: block; }
+  .w9fc-admin-settings .form-table th, .w9fc-admin-settings .form-table td { display: block; width: auto; padding: 8px 0; }
+  .w9fc-admin-settings .form-table td { padding-bottom: 18px; }
+  .w9fc-page-item { align-items: flex-start; }
+  .w9fc-license-actions { align-items: stretch; }
+  .w9fc-license-actions form:first-child { width: 100%; }
+  body[class*="w9fc_"] .wrap .tablenav .actions { float: none; }
+}
+.w9fc-table-scroll { max-width: 100%; overflow-x: auto; }
+.w9fc-table-scroll .widefat { min-width: 650px; }
+body[class*="w9fc_"] .wrap .w9fc-destructive { color: #b32d2e; border-color: #dba9a9; }
+body[class*="w9fc_"] .wrap .w9fc-destructive:hover,
+body[class*="w9fc_"] .wrap .w9fc-destructive:focus-visible { color: #8a2424; border-color: #b32d2e; }
